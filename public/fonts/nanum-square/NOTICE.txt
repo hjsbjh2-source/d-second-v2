@@ -1,0 +1,20 @@
+NanumSquare Font Notice
+
+Files in this folder:
+- NanumSquareL.ttf
+- NanumSquareR.ttf
+- NanumSquareB.ttf
+
+Copyright (c) 2010, NAVER Corporation (https://www.navercorp.com/)
+License: SIL Open Font License, Version 1.1
+
+Official NAVER Nanum font license notice:
+https://help.naver.com/support/contents/contents.help?categoryNo=3497&serviceNo=1074
+
+SIL Open Font License reference:
+https://scripts.sil.org/OFL
+
+Use note:
+Nanum fonts are provided free of charge for personal and commercial use under
+the SIL Open Font License. The font files themselves must not be sold by
+themselves. Keep this notice with the distributed app package.
